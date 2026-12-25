@@ -5,6 +5,7 @@
 
 - **官方网站（多线路极速下载）**：https://liuli.heihu.win
 - **最新版本下载**：[前往 Releases 获取最新安装包](https://github.com/heihu520/liuli-ledger-releases/releases/latest)
+- **爱发电赞助 / 开通 Pro 会员**：https://ifdian.net/a/heihu520
 - **官方 QQ 交流群**：`1139110863`（进群免费领 1 个月 Pro 试用会员，群内不定期赠送会员兑换码）
 - **官方 Telegram 群组**：https://t.me/liuliledger
 
@@ -41,7 +42,8 @@
 ## 系统要求
 - Android 10 及以上（`arm64-v8a`）
 
-## 交流与反馈
+## 支持与交流
 - **官方网站**：https://liuli.heihu.win
+- **爱发电赞助**：https://ifdian.net/a/heihu520
 - **QQ 交流群**：`1139110863`
 - **Telegram 群组**：https://t.me/liuliledger
